@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details | HireVision</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .details-container {
+            max-width: 900px;
+            margin: 4rem auto;
+            background: var(--surface);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+        .details-header {
+            padding: 3rem;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+        .details-body {
+            padding: 3rem;
+        }
+        .info-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 1rem;
+            background: var(--background);
+            border-radius: 2rem;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            margin-right: 1rem;
+            margin-bottom: 1rem;
+        }
+        .sidebar {
+            background: #f8fafc;
+            padding: 2rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+        }
+        .apply-card {
+            position: sticky;
+            top: 100px;
+        }
+        p { margin-bottom: 1.5rem; color: #475569; }
+        ul { margin-bottom: 1.5rem; padding-left: 1.5rem; color: #475569; }
+        li { margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap"></i>
+                HireVision
+            </a>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="browse-jobs.html" class="nav-link">Find Jobs</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="#" class="nav-link">Companies</a>
+            </nav>
+            <div class="nav-actions" style="display: flex; gap: 1rem;">
+                <a href="post-job.html" class="btn btn-outline" style="display: flex; align-items: center;">Post a Job</a>
+                <button class="btn btn-primary">Sign In</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div style="margin-top: 2rem;">
+            <a href="index.html" class="nav-link" style="display: flex; align-items: center; gap: 0.5rem;">
+                <i data-lucide="arrow-left" style="width: 18px;"></i>
+                Back to search
+            </a>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; margin-bottom: 5rem;">
+            <div class="details-container" style="margin: 2rem 0;">
+                <div class="details-header">
+                    <div>
+                        <div class="company-logo" style="width: 64px; height: 64px; font-size: 1.5rem; margin-bottom: 1.5rem;">ST</div>
+                        <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Senior Product Designer</h1>
+                        <p style="font-size: 1.25rem; font-weight: 500; color: var(--primary); margin-bottom: 0;">Stripe • Global Payments</p>
+                    </div>
+                    <button class="btn btn-primary" style="padding: 1rem 2.5rem;">Apply Now</button>
+                </div>
+                <div class="details-body">
+                    <div style="margin-bottom: 2rem;">
+                        <div class="info-pill"><i data-lucide="map-pin"></i> Remote</div>
+                        <div class="info-pill"><i data-lucide="briefcase"></i> Full-time</div>
+                        <div class="info-pill"><i data-lucide="dollar-sign"></i> $140k - $190k</div>
+                        <div class="info-pill"><i data-lucide="calendar"></i> Posted 2 days ago</div>
+                    </div>
+
+                    <h3>About the role</h3>
+                    <p>We're looking for a Senior Product Designer to join our team in building the next generation of financial tools. You'll work closely with engineers and product managers to create seamless experiences for millions of users worldwide.</p>
+                    
+                    <h3>What you'll do</h3>
+                    <ul>
+                        <li>Lead the design of complex financial products from conception to launch.</li>
+                        <li>Collaborate with cross-functional teams to define product strategy and roadmap.</li>
+                        <li>Conduct user research and translate insights into delightful user experiences.</li>
+                        <li>Mentor junior designers and contribute to our growing design system.</li>
+                    </ul>
+
+                    <h3>Requirements</h3>
+                    <ul>
+                        <li>5+ years of experience in product design, preferably in fintech or SaaS.</li>
+                        <li>A strong portfolio demonstrating mastery of visual and interaction design.</li>
+                        <li>Experience with Figma and modern design tools.</li>
+                        <li>Excellent communication and storytelling skills.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+                <div class="sidebar apply-card">
+                    <h3 style="margin-bottom: 1.5rem;">Job Summary</h3>
+                    <div style="display: flex; flex-direction: column; gap: 1rem;">
+                        <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                            <span style="color: var(--text-muted);">Experience</span>
+                            <span style="font-weight: 600;">Senior Level</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                            <span style="color: var(--text-muted);">Work Mode</span>
+                            <span style="font-weight: 600;">WFH / Remote</span>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; font-size: 0.95rem;">
+                            <span style="color: var(--text-muted);">Application Ends</span>
+                            <span style="font-weight: 600;">May 15, 2026</span>
+                        </div>
+                    </div>
+                    <hr style="margin: 1.5rem 0; border: none; border-top: 1px solid var(--border);">
+                    <button class="btn btn-primary" style="width: 100%; margin-bottom: 1rem;">Apply for this position</button>
+                    <button class="btn btn-outline" style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                        <i data-lucide="bookmark" style="width: 18px;"></i>
+                        Save Job
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <!-- Same footer as index -->
+        <div class="container">
+            <div class="footer-bottom" style="border: none;">
+                <p>&copy; 2026 HireVision Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

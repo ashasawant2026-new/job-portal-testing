@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HireVision | Find Your Dream Career</title>
+    <meta name="description" content="Browse thousands of premium job opportunities from top tech companies.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" aria-hidden="true" class="lucide lucide-zap"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                HireVision
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="browse-jobs.html" class="nav-link">Find Jobs</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions" style="display: flex; gap: 1rem; align-items: center;">
+                <a href="post-job.html" class="btn btn-outline" style="display: flex; align-items: center;">Post a Job</a>
+                <button class="btn btn-primary" style="white-space: nowrap;">Sign In</button>
+                <button class="mobile-nav-toggle" id="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <span class="hero-tag">New positions added every hour</span>
+                <h1>Find the next step in your <span class="animate-text">professional journey</span>.</h1>
+                <p>HireVision helps you connect with the world's most innovative companies and land a job you actually love.</p>
+                
+                <div class="search-box">
+                    <div class="search-input">
+                        <i data-lucide="search"></i>
+                        <input type="text" id="keyword" placeholder="Job title or keyword">
+                    </div>
+                    <div style="width: 1px; background: var(--border); margin: 0.5rem 0;"></div>
+                    <div class="search-input">
+                        <i data-lucide="map-pin"></i>
+                        <input type="text" id="location" placeholder="City or remote">
+                    </div>
+                    <button class="btn btn-primary" id="search-btn">Search Jobs</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container reveal" id="jobs">
+            <div class="section-header">
+                <div class="section-title">
+                    <h2>Featured Opportunities</h2>
+                    <p>Hand-picked jobs from top-tier companies research.</p>
+                </div>
+                <a href="browse-jobs.html" class="nav-link" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 600;">
+                    View all 2,400+ jobs
+                    <i data-lucide="arrow-right" style="width: 18px;"></i>
+                </a>
+            </div>
+
+            <div class="jobs-slider">
+                <div class="jobs-track-wrap">
+                    <div class="jobs-track" id="jobs-grid">
+                        <!-- Jobs will be injected here by JS -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" style="background: #f1f5f9; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+            <div class="container why-grid">
+                <div>
+                    <span class="hero-tag" style="background: #fff; margin-bottom: 1.5rem;">Why HireVision?</span>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">The next generation of <span style="color: var(--primary);">talent matching</span>.</h2>
+                    <p style="color: var(--text-muted); font-size: 1.125rem; margin-bottom: 2rem;">
+                        We believe that a job is more than just a paycheck—it's a path to personal and professional fulfillment. HireVision connects the world's most innovative companies with the talent they need to thrive.
+                    </p>
+                    <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="background: var(--primary); color: white; padding: 0.5rem; border-radius: 8px; height: fit-content;"><i data-lucide="check" style="width: 20px; height: 20px;"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Hand-picked Opportunities</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">We vet every company to ensure a high-quality experience.</p>
+                            </div>
+                        </div>
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="background: var(--primary); color: white; padding: 0.5rem; border-radius: 8px; height: fit-content;"><i data-lucide="shield" style="width: 20px; height: 20px;"></i></div>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Trust & Security</h4>
+                                <p style="font-size: 0.9rem; color: var(--text-muted);">Your data is protected, and our processes are fully transparent.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="background: var(--surface); padding: 3rem; border-radius: 2rem; box-shadow: var(--shadow-lg); border: 1px solid var(--border);">
+                    <div style="text-align: center; margin-bottom: 2rem;">
+                        <div style="width: 80px; height: 80px; background: #eef2ff; color: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                            <i data-lucide="heart" style="width: 40px; height: 40px;"></i>
+                        </div>
+                        <h3>Join 8M+ Seekers</h3>
+                        <p style="color: var(--text-muted);">Start your professional journey with the platform that cares about your growth.</p>
+                    </div>
+                    <a href="about.html" class="btn btn-outline" style="width: 100%; text-align: center; display: block;">Learn More About Us</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section reveal" style="background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); overflow: hidden;">
+            <div class="container" style="text-align: center; margin-bottom: 3rem;">
+                <h2>Trusted by industry leaders</h2>
+            </div>
+            
+            <div class="logo-slider">
+                <div class="logo-track">
+                    <!-- Set 1 -->
+                    <div class="slide"><img src="logo_1.png" alt="Google"></div>
+                    <div class="slide"><img src="logo_2.png" alt="Stripe"></div>
+                    <div class="slide"><img src="logo_1.png" alt="NETFLIX"></div>
+                    <div class="slide"><img src="logo_2.png" alt="Tesla"></div>
+                    <div class="slide"><img src="logo_1.png" alt="Microsoft"></div>
+                    <div class="slide"><img src="logo_2.png" alt="Discord"></div>
+                    <div class="slide"><img src="logo_1.png" alt="Airbnb"></div>
+                    <!-- Set 2 -->
+                    <div class="slide"><img src="logo_1.png" alt="Google"></div>
+                    <div class="slide"><img src="logo_2.png" alt="Stripe"></div>
+                    <div class="slide"><img src="logo_2.png" alt="NETFLIX"></div>
+                    <div class="slide"><img src="logo_2.png" alt="Tesla"></div>
+                    <div class="slide"><img src="logo_1.png" alt="Microsoft"></div>
+                    <div class="slide"><img src="logo_2.png" alt="Discord"></div>
+                    <div class="slide"><img src="logo_1.png" alt="Airbnb"></div>
+                </div>
+            </div>
+        </section>
+        <!-- Blog Section -->
+        <section class="section reveal" id="blog">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title">
+                        <h2>Latest from the Blog</h2>
+                        <p>Career advice, industry trends, and more.</p>
+                    </div>
+                </div>
+
+                <div class="blog-slider">
+                    <div class="blog-track" id="blog-track">
+                        <!-- post 1 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80" alt="Tech">
+                            </div>
+                            <div class="blog-details">
+                                <span class="blog-category">Career Advice</span>
+                                <h3>10 Tips for Your Next Technical Interview</h3>
+                                <p>Preparation is key. Learn how to showcase your problem-solving skills effectively.</p>
+                                <div class="blog-footer">
+                                    <span>April 12, 2026</span>
+                                    <a href="#">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- post 2 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Remote Work">
+                            </div>
+                            <div class="blog-details">
+                                <span class="blog-category">Industry Trends</span>
+                                <h3>The Future of Remote Work in 2026</h3>
+                                <p>Remote work is evolving. Discover what to expect in the coming years.</p>
+                                <div class="blog-footer">
+                                    <span>April 10, 2026</span>
+                                    <a href="#">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- post 3 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="salary_negotiation_blog_1775728198918.png" alt="Salary Negotiation">
+                            </div>
+                            <div class="blog-details">
+                                <span class="blog-category">Negotiation</span>
+                                <h3>How to Negotiate Your Salary Like a Pro</h3>
+                                <p>Don't leave money on the table. Expert tips on handling the compensation talk.</p>
+                                <div class="blog-footer">
+                                    <span>April 8, 2026</span>
+                                    <a href="#">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- post 4 -->
+                        <div class="blog-card">
+                            <div class="blog-img">
+                                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=400&q=80" alt="Brand">
+                            </div>
+                            <div class="blog-details">
+                                <span class="blog-category">Personal Branding</span>
+                                <h3>Building a Personal Brand as a Developer</h3>
+                                <p>Your github is just the start. How to stand out in a crowded market.</p>
+                                <div class="blog-footer">
+                                    <span>April 5, 2026</span>
+                                    <a href="#">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section reveal" style="background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);">
+            <div class="container">
+                <div style="text-align: center; margin-bottom: 4rem;">
+                    <span class="hero-tag" style="background: #fff; margin-bottom: 1rem;">Testimonials</span>
+                    <h2 style="font-size: 2.5rem; margin-top: 1rem;">Trust from <span style="color: var(--primary);">Thousands</span> of Users</h2>
+                </div>
+
+                <div class="testimonial-slider">
+                    <div class="testimonial-track" id="testimonial-track">
+                        <!-- Card 1 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i data-lucide="quote"></i></div>
+                            <p class="testimonial-text">"HireVision completely transformed my job search. Within two weeks, I landed a role at a top-tier tech company that I never thought possible."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background: #e0e7ff; color: var(--primary);">JD</div>
+                                <div>
+                                    <h4 style="margin-bottom: 0;">Jane Doe</h4>
+                                    <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0;">Frontend Developer @ Stripe</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i data-lucide="quote"></i></div>
+                            <p class="testimonial-text">"The platform is incredibly intuitive. The matching algorithm actually works—I only saw jobs that were a perfect fit for my skills."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background: #ecfdf5; color: #10b981;">MS</div>
+                                <div>
+                                    <h4 style="margin-bottom: 0;">Mark Smith</h4>
+                                    <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0;">Product Manager @ Netflix</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i data-lucide="quote"></i></div>
+                            <p class="testimonial-text">"As a recruiter, HireVision is a game-changer. The quality of candidates is significantly higher than other platforms we've used in the past."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background: #fff7ed; color: #f59e0b;">AR</div>
+                                <div>
+                                    <h4 style="margin-bottom: 0;">Alex Rivera</h4>
+                                    <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0;">Head of HR @ Airbnb</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="testimonial-card">
+                            <div class="quote-icon"><i data-lucide="quote"></i></div>
+                            <p class="testimonial-text">"The career resources and interview prep tips on HireVision were instrumental in my transition to Big Tech. Highly recommended!"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background: #dcfce7; color: #166534;">SW</div>
+                                <div>
+                                    <h4 style="margin-bottom: 0;">Sarah Wilson</h4>
+                                    <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 0;">Software Engineer @ Google</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo footer-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" aria-hidden="true" class="lucide lucide-zap"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                        HireVision
+                    </a>
+                    <p class="footer-desc">Building the most advanced recruitment platform for the modern workforce.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">For Candidates</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Browse Jobs</a></li>
+                        <li><a href="#">Salary Tools</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">For Employers</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Post a Job</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Candidate Search</a></li>
+                        <li><a href="#">Enterprise</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HireVision Inc. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#"><i data-lucide="twitter" style="width: 20px;"></i></a>
+                    <a href="#"><i data-lucide="linkedin" style="width: 20px;"></i></a>
+                    <a href="#"><i data-lucide="github" style="width: 20px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-sticky" target="_blank" title="Chat with us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.94 3.659 1.437 5.634 1.437h.005c6.558 0 11.894-5.335 11.897-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navLinks = document.getElementById('nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = menuToggle.querySelector('i');
+            if (navLinks.classList.contains('active')) {
+                icon.setAttribute('data-lucide', 'x');
+            } else {
+                icon.setAttribute('data-lucide', 'menu');
+            }
+            lucide.createIcons();
+        });
+
+        // Back to Top Logic
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Testimonial Auto-Slider
+        const track = document.getElementById('testimonial-track');
+        let isPaused = false;
+        
+        track.addEventListener('mouseenter', () => isPaused = true);
+        track.addEventListener('mouseleave', () => isPaused = false);
+
+        function autoScroll() {
+            if (isPaused) return;
+            
+            const maxScroll = track.scrollWidth - track.clientWidth;
+            if (track.scrollLeft >= maxScroll - 1) {
+                track.scrollTo({ left: 0, behavior: 'smooth' });
+            } else {
+                track.scrollBy({ left: 300, behavior: 'smooth' });
+            }
+        }
+
+        setInterval(autoScroll, 4000);
+
+        // Blog Auto-Slider
+        const blogTrack = document.getElementById('blog-track');
+        let blogPaused = false;
+        
+        blogTrack.addEventListener('mouseenter', () => blogPaused = true);
+        blogTrack.addEventListener('mouseleave', () => blogPaused = false);
+
+        function autoScrollBlog() {
+            if (blogPaused) return;
+            
+            const maxScrollBlog = blogTrack.scrollWidth - blogTrack.clientWidth;
+            if (blogTrack.scrollLeft >= maxScrollBlog - 1) {
+                blogTrack.scrollTo({ left: 0, behavior: 'smooth' });
+            } else {
+                blogTrack.scrollBy({ left: 382, behavior: 'smooth' }); // card width + gap
+            }
+        }
+
+        setInterval(autoScrollBlog, 5000); // Slightly slower than testimonials
+    </script>
+</body>
+</html>

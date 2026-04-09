@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | HireVision</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            margin: 4rem 0;
+        }
+        .contact-info-card {
+            background: var(--primary);
+            color: white;
+            padding: 3rem;
+            border-radius: var(--radius);
+        }
+        .info-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+            align-items: center;
+        }
+        .info-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .contact-form {
+            background: var(--surface);
+            padding: 3rem;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-lg);
+        }
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .form-label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+        .form-input {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            border: 1px solid var(--border);
+            font-family: var(--font-sans);
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+        @media (max-width: 992px) {
+            .contact-layout { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" aria-hidden="true" class="lucide lucide-zap"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                HireVision
+            </a>
+            <nav class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="browse-jobs.html" class="nav-link">Find Jobs</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="nav-actions" style="display: flex; gap: 1rem; align-items: center;">
+                <a href="post-job.html" class="btn btn-outline" style="display: flex; align-items: center;">Post a Job</a>
+                <button class="btn btn-primary" style="white-space: nowrap;">Sign In</button>
+                <button class="mobile-nav-toggle" id="menu-toggle">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div style="text-align: center; margin-top: 4rem;">
+            <h1>Get in Touch</h1>
+            <p style="color: var(--text-muted); margin-top: 1rem;">Have questions or need support? We're here to help.</p>
+        </div>
+
+        <div class="contact-layout">
+            <div class="contact-info-card">
+                <h3 style="color: white; margin-bottom: 2rem; font-size: 1.5rem;">Contact Information</h3>
+                
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="mail"></i></div>
+                    <div>
+                        <p style="opacity: 0.7; font-size: 0.875rem;">Email us at</p>
+                        <p style="font-weight: 600;">hello@hirevision.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="phone"></i></div>
+                    <div>
+                        <p style="opacity: 0.7; font-size: 0.875rem;">Call us at</p>
+                        <p style="font-weight: 600;">+1 (555) 000-0000</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                    <div>
+                        <p style="opacity: 0.7; font-size: 0.875rem;">Visit us</p>
+                        <p style="font-weight: 600;">123 Innovation Drive,<br>San Francisco, CA 94103</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 4rem; display: flex; gap: 1rem;">
+                    <a href="#" style="background: rgba(255,255,255,0.1); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;"><i data-lucide="twitter" style="width: 20px;"></i></a>
+                    <a href="#" style="background: rgba(255,255,255,0.1); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;"><i data-lucide="linkedin" style="width: 20px;"></i></a>
+                    <a href="#" style="background: rgba(255,255,255,0.1); width: 40px; height: 40px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white;"><i data-lucide="instagram" style="width: 20px;"></i></a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <form id="contact-us-form">
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                        <div class="form-group">
+                            <label class="form-label">First Name</label>
+                            <input type="text" class="form-input" placeholder="John" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Last Name</label>
+                            <input type="text" class="form-input" placeholder="Doe" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input type="email" class="form-input" placeholder="john@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Subject</label>
+                        <select class="form-input">
+                            <option>General Inquiry</option>
+                            <option>Job Seeker Support</option>
+                            <option>Employer Support</option>
+                            <option>Feedback</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-input" style="min-height: 150px; resize: vertical;" placeholder="How can we help you?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">Send Message</button>
+                </form>
+
+                <div id="success-message" style="display: none; text-align: center; padding: 2rem 0;">
+                    <i data-lucide="send" style="width: 48px; height: 48px; color: var(--primary); margin-bottom: 1.5rem;"></i>
+                    <h2>Message Sent!</h2>
+                    <p style="color: var(--text-muted); margin-top: 1rem;">We'll get back to you as soon as possible.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="logo footer-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" aria-hidden="true" class="lucide lucide-zap"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                        HireVision
+                    </a>
+                    <p class="footer-desc">Building the most advanced recruitment platform for the modern workforce.</p>
+                </div>
+                <div>
+                    <h4 class="footer-title">For Candidates</h4>
+                    <ul class="footer-links">
+                        <li><a href="browse-jobs.html">Browse Jobs</a></li>
+                        <li><a href="#">Salary Tools</a></li>
+                        <li><a href="#">Career Advice</a></li>
+                        <li><a href="#">Job Alerts</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">For Employers</h4>
+                    <ul class="footer-links">
+                        <li><a href="post-job.html">Post a Job</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Candidate Search</a></li>
+                        <li><a href="#">Enterprise</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HireVision Inc. All rights reserved.</p>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#"><i data-lucide="twitter" style="width: 20px;"></i></a>
+                    <a href="#"><i data-lucide="linkedin" style="width: 20px;"></i></a>
+                    <a href="#"><i data-lucide="github" style="width: 20px;"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        document.getElementById('contact-us-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('contact-us-form').style.display = 'none';
+            document.getElementById('success-message').style.display = 'block';
+            lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
